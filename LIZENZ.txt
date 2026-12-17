@@ -1,0 +1,51 @@
+Ratio - Lizenz (Freeware)
+
+Copyright (c) 2026 timelesstalesclassics. Alle Rechte vorbehalten.
+
+1. Nutzung
+   Sie dürfen Ratio kostenlos nutzen, privat und gewerblich, auf beliebig vielen
+   eigenen Geräten.
+
+2. Weitergabe
+   Bitte geben Sie Ratio nicht selbst weiter, sondern verweisen Sie auf die offizielle
+   Bezugsquelle: https://github.com/timelesstalesclassics/ratio-windows
+   Nur dort gibt es die geprüfte, signierte Fassung mit Updates.
+
+3. Keine Veränderung
+   Sie dürfen Ratio nicht verändern, nicht zurückübersetzen (dekompilieren,
+   disassemblieren) und keine abgeleiteten Fassungen verbreiten - soweit das Gesetz dies
+   nicht ausdrücklich erlaubt.
+
+4. Fremde Bestandteile
+   Ratio enthält Bestandteile anderer Urheber. Für sie gelten deren Lizenzen, siehe
+   DRITTANBIETER.txt. Diese Lizenz schränkt Ihre Rechte daraus nicht ein.
+
+5. Keine Gewähr
+   Ratio wird ohne Gewähr bereitgestellt, so wie es ist. Gehaftet wird nur im
+   gesetzlich zwingenden Umfang, insbesondere bei Vorsatz und grober Fahrlässigkeit sowie
+   bei Verletzung von Leben, Körper oder Gesundheit.
+
+6. Alle Rechte, die hier nicht ausdrücklich eingeräumt werden, bleiben vorbehalten.
+
+7. Fremde Dienste
+   Ratio zeigt den Dienst „Lexware Office“ in einem eigenen Fenster. Für die Nutzung des
+   Dienstes gelten die Bedingungen seines Anbieters. Ratio ist kein Angebot des
+   Anbieters und nicht mit ihm verbunden; genannte Namen sind Marken ihrer Inhaber.
+
+
+------------------------------------------------------------------------------------------
+Ratio - Licence (freeware), short English version
+
+Copyright (c) 2026 timelesstalesclassics. All rights reserved.
+
+You may use Ratio free of charge, for private and commercial purposes, on any number
+of your own devices. Please do not redistribute it yourself; refer to the official source
+instead: https://github.com/timelesstalesclassics/ratio-windows . You may not modify, decompile or disassemble it, or
+distribute derived versions, except where the law expressly permits this. Third-party
+components are subject to their own licences (see DRITTANBIETER.txt); this licence does not
+restrict your rights under them. Ratio is provided "as is", without warranty; liability
+is limited to the extent permitted by law. All rights not expressly granted are reserved.
+Ratio displays the service "Lexware Office" in its own window. Use of the service is subject
+to its provider's terms. Ratio is not offered by or affiliated with the provider; names
+mentioned are trademarks of their owners.
+The German version above is the governing one.
