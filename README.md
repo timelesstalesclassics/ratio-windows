@@ -8,7 +8,7 @@ Administratorrechte.
 zeigt die Seite app.lexware.de unverändert mit Microsoft Edge WebView2, das unter Windows 10 und
 11 dabei ist. Sie brauchen ein eigenes Lexware-Konto.
 
-### Installieren und aktualisieren
+### Installieren
 
 In **PowerShell** (Startmenü → „PowerShell“) eingeben:
 
@@ -16,16 +16,39 @@ In **PowerShell** (Startmenü → „PowerShell“) eingeben:
 irm https://github.com/timelesstalesclassics/ratio-windows/releases/latest/download/installieren.ps1 | iex
 ```
 
-Das Skript lädt die neueste Version, prüft ihre SHA-256-Prüfsumme und legt sie nach
+Das Skript lädt die neueste Version, prüft die Prüfsummen und legt sie nach
 `%LOCALAPPDATA%\Programs\Ratio` – mit Startmenü-Eintrag und Eintrag unter
 *Einstellungen → Apps*. Ist Claude Desktop installiert, fragt es, ob Ratio dort als
-Verbindung eingetragen werden soll.
+Verbindung eingetragen werden soll. Das Skript kann jederzeit erneut laufen.
 
-**Updates:** im Menü **Ratio → Nach Updates suchen …**. Geladen wird nur nach Ihrer
-Zustimmung; die Prüfsumme wird mit GitHub verglichen. Das Skript oben kann jederzeit erneut laufen.
+### Updates
 
-Die `ratio.exe` lässt sich auch direkt herunterladen und starten; Windows SmartScreen warnt
-dann, weil das Programm nicht signiert und selten geladen ist.
+Im Menü **Ratio → Nach Updates suchen …**. Ratio sucht im Hintergrund und zeigt, was sich
+geändert hat; geladen und eingespielt wird erst nach Ihrer Zustimmung.
+
+- **Signiert.** Jede Version bringt ein signiertes Verzeichnis ihrer Dateien mit. Ratio prüft die
+  Signatur mit einem Schlüssel, der fest im Programm steht, und die geladenen Dateien gegen dieses
+  Verzeichnis. Passt etwas nicht, wird das Update abgelehnt und die bisherige Version bleibt.
+- **Versionsordner.** Jede Version liegt in einem eigenen Ordner
+  (`Programs\Ratio\versionen\<Version>`); die aktuelle und die vorige bleiben erhalten.
+  `Programs\Ratio\ratio.exe` ist eine kleine Startdatei, die die aktuelle Version startet. Auf sie
+  zeigen Startmenü und Claude Desktop, deshalb ändert ein Update daran nichts.
+- **Zurück.** Nach einem Update gibt es im Menü **Zurück auf Version …**. Das schaltet auf die
+  vorige Version; Anmeldung, Einstellungen und Downloads bleiben. Über denselben Eintrag kommen Sie
+  wieder vor. Von selbst bietet Ratio die verlassene Version nicht wieder an, wohl aber, wenn Sie
+  selbst nach Updates suchen.
+- **Nicht, während die Fräse läuft.** Steht an diesem Rechner eine Fräse, die gerade ein Programm
+  abarbeitet (`C:\ProgramData\Saalburg\fraese.txt` beginnt mit `2`), wird nichts eingespielt,
+  umgeschaltet oder neu gestartet; Ratio sagt das und Sie versuchen es später. Auch das
+  Installationsskript hält sich daran.
+
+**Von Ratio 1.0 kommend:** „Nach Updates suchen“ holt die 1.1 noch auf dem alten Weg. Beim ersten
+Start danach zieht Ratio von selbst in die Versionsordner um (dafür braucht es einmal das Netz);
+Verknüpfung, Anmeldung, Einstellungen, Downloads und der Eintrag in Claude Desktop bleiben. Bis
+dahin läuft es wie bisher.
+
+Die `ratio.exe` aus dem Release lässt sich auch direkt herunterladen und starten; Windows
+SmartScreen warnt dann, weil das Programm keine Codesignatur für Windows hat und selten geladen wird.
 
 ### Bedienen
 
@@ -46,11 +69,13 @@ Kamera, Mikrofon, Standort und Benachrichtigungen lehnt Ratio für die Seite ab.
 
 ### Ablage und Sicherheit
 
+- Programm: `%LOCALAPPDATA%\Programs\Ratio` (Startdatei, `versionen\`, `aktuell.txt`, `vorige.txt`).
 - Profil (Anmeldung, Cookies): `%LOCALAPPDATA%\Ratio\Profil` – nur für diesen Windows-Benutzer.
 - Downloads: `Dokumente\Ratio`.
 - Fenstergröße und Dauer der Freigabe: `%APPDATA%\Ratio\fenster.conf`, `einstellungen.conf`.
 - Ratio speichert keine Zugangsdaten selbst. Das Programm verbindet sich von sich aus nur
-  mit GitHub, und nur, wenn Sie nach Updates suchen. Die Seite lädt Microsoft Edge WebView2;
+  mit GitHub: wenn Sie nach Updates suchen, und einmal für den Umzug von Ratio 1.0 in die
+  Versionsordner. Die Seite lädt Microsoft Edge WebView2;
   dafür gelten Microsofts Angaben zu Edge.
 
 ### Steuerung durch Claude (Claude Desktop)
