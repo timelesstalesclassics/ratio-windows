@@ -141,3 +141,10 @@ selbst.
 *Einstellungen → Apps → Ratio → Deinstallieren* entfernt das Programm **samt Profil**
 (Anmeldung bei Lexware) und Einstellungen. Ihre Downloads in `Dokumente\Ratio` bleiben. Den
 Eintrag `ratio` in Claude Desktop löschen Sie bitte selbst.
+
+### Lizenz
+
+Lizenz: Freeware, siehe [LIZENZ.txt](LIZENZ.txt) – kostenlos nutzbar, privat und gewerblich. Die
+Hinweise zu Bestandteilen anderer Urheber stehen in [DRITTANBIETER.txt](DRITTANBIETER.txt). Beide
+Dateien hängen an jedem Release, liegen nach dem Installieren im Programmordner und sind im Menü
+unter **Ratio → Lizenz** zu finden. Für Lexware Office selbst gelten die Bedingungen von Lexware.
